@@ -1,0 +1,84 @@
+@charset "UTF-8";
+/* CSS Document */
+
+.bun-top {
+  background: #d2a679;        /* soft warm bun color */
+  height: 50px;
+  width: 220px;
+  border-radius: 50% 50% 40% 40%;
+  border: 2px solid #b07d4a;
+  margin: 0 auto;
+}
+
+.bun-bottom {
+  background: #d2a679;        /* match the bun-top */
+  height: 40px;
+  width: 220px;
+  border-radius: 40% 40% 50% 50%;
+  border: 2px solid #b07d4a;
+  margin: 0 auto;
+}
+
+.cheese {
+  background: #ffd966;        /* mellow yellow cheese */
+  height: 18px;
+  width: 190px;
+  border-radius: 12%;
+  border: 1px solid #cca300;
+  margin: 3px auto;
+}
+
+.patty {
+  background: #4b2e0c;        /* rich brown patty */
+  height: 35px;
+  width: 180px;
+  border-radius: 18%;
+  border: 1px solid #2d1b05;
+  margin: 3px auto;
+}
+
+.veggie-patty {
+  background: #7c5c3a;        /* earthy veggie patty */
+  height: 30px;
+  width: 180px;
+  border-radius: 20%;
+  border: 1px solid #5b4328;
+  margin: 3px auto;
+}
+
+.tomato {
+  background: #e55347;        /* fresh tomato red */
+  height: 14px;
+  width: 190px;
+  border-radius: 50%;
+  border: 1px solid #b03a31;
+  margin: 3px auto;
+}
+
+.lettuce {
+  background: #49a84b;        /* fresh green lettuce */
+  height: 15px;
+  width: 190px;
+  border-radius: 20%;
+  border: 1px solid #2f6f2e;
+  margin: 3px auto;
+}
+
+.avocado {
+  background: #88b04b;        /* creamy avocado green */
+  height: 15px;
+  width: 190px;
+  border-radius: 20%;
+  border: 1px solid #5c7e2e;
+  margin: 3px auto;
+}
+
+/* Overlap layers for a natural stacked look */
+.burger div {
+  margin: -6px auto 0 auto;
+  display: block;
+}
+
+.burger div:first-child {
+  margin-top: 0;
+}
